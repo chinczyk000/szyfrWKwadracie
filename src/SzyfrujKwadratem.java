@@ -7,7 +7,7 @@ public class SzyfrujKwadratem {
         this.tekstDoZaszyfrowania = tekstDoZaszyfrowania;
     }
 
-    public void szyfrujKwadratem(){
+    public String szyfrujKwadratem(){
         while(bokKwadratu*bokKwadratu < tekstDoZaszyfrowania.length()){
             bokKwadratu++;
         }
@@ -19,6 +19,6 @@ public class SzyfrujKwadratem {
                 tekstZaszyfrowany= tekstZaszyfrowany + tekstDoZaszyfrowania.charAt(j);
             }
         }
-        System.out.println(tekstZaszyfrowany);
+        return tekstZaszyfrowany;
     }
 }
